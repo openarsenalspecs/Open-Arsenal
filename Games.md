@@ -8,57 +8,85 @@ All specifications are released under the GNU Affero General Public License v3.0
 
 # Game Specs 
 
-- [**AETHER STAGE Module Specification**](https://github.com/openarsenalspecs/Video/blob/0caa50bf9ecb1b9eb5975d85c198deb6fe7e1979/AETHER%20STAGE.md)    
-  [https://roxanneardary.com/aether-stage/](https://roxanneardary.com/aether-stage/)  
-  Cinematic spatial intelligence system that converts productions into physics-aware, programmable 360-degree simulations with director controls for game cinematics and world-building.  
+[**Adaptive Render Graph**](https://roxanneardary.com/adaptive-render-graph/)  
+[Current Adaptive Render Graph specification](https://roxanneardary.com/adaptive-render-graph-specification/)  
+Adaptive Render Graph is an open-source visual asset intelligence platform that organizes complex creative resources into connected graphs for intelligent processing, transformation, optimization, and rendering. Its Game Engine and Interactive Environment Plugin provides game interface asset integration, dynamic visual asset selection, runtime asset adaptation, component reuse across scenes, and interactive rendering integration.
 
-- [**Agility Ascension Module Specification**](https://github.com/openarsenalspecs/Simulations/blob/fa38213c81b9c7c42eba347b25e8df5c0f0ac198/Agility%20Ascension.md)    
-  [https://roxanneardary.com/agility-ascension/](https://roxanneardary.com/agility-ascension/)  
-  Dog agility training and competition simulation game with progression systems, environmental challenges, distance handling mechanics, and competitive trial experiences.
+[**Agility Ascension**](https://roxanneardary.com/agility-ascension/)  
+[Current Agility Ascension specification](https://roxanneardary.com/agility-ascension-specification/)  
+Agility Ascension brings canine sports into an interactive gaming experience where players navigate agility courses, develop handler-dog coordination, and advance through increasingly challenging competitions. Its Multiplayer Plugin extends the core game into shared online training and competition with cooperative handler and dog teams, shared training fields, competitive and ranked trials, and tournaments.
 
-- [**Applied Unknowns Module Specification**](https://github.com/openarsenalspecs/Virtual-Reality/blob/bb540c466bfabe1809ad499656da534c239e01da/Applied%20Unknowns.md)     
-  [https://roxanneardary.com/applied-unknowns/](https://roxanneardary.com/applied-unknowns/)  
-  Action-adventure scientific sandbox where player actions become validated, permanent infrastructure within a persistent deterministic world.
+[**Applied Unknowns**](https://roxanneardary.com/applied-unknowns/)  
+[Current Applied Unknowns specification](https://roxanneardary.com/applied-unknowns-specification/)  
+Applied Unknowns is an experimental open-world adventure centered on discovering how the world works, testing possible solutions, and converting successful discoveries into lasting, functional structures. Its gameplay turns exploration, hypothesis testing, and environmental or logistical problem solving into validated actions that can become permanent infrastructure in the world.
 
-- **Atlas Continuum System**  
-  [https://roxanneardary.com/atlas-continuum-system/](https://roxanneardary.com/atlas-continuum-system/)  
-  Specification-driven system for compiling persistent narrative worlds with structured storytelling, reusable characters and assets, and integrated physics simulation for interactive experiences.
+[**CineRenderAI**](https://roxanneardary.com/cinerenderai/)  
+[Current CineRenderAI specification](https://roxanneardary.com/cinerenderai-specification/)  
+CineRenderAI develops AI-assisted graphics reconstruction technology that improves real-time visual fidelity through intelligent enhancement of illumination, surface properties, reflections, fine detail, and temporal consistency. Its Legacy Game Enhancement Plugin supports older rendering pipelines and games, while its Game Engine Plugins integrate with engines such as Godot, Unreal Engine, and Unity.
 
-- [**CineRenderAI Module Specifications**](https://github.com/openarsenalspecs/Simulations/blob/54d12b474bfb8514b4c0f29b1a545a443a3ea7c0/CineRenderAI.md)  
-  [https://roxanneardary.com/cinerenderai/](https://roxanneardary.com/cinerenderai/)  
-  Open-source real-time neural rendering engine that transforms game visuals into cinematic-quality experiences using AI-enhanced lighting, materials, and temporal stability.
+[**CIRCUITRY**](https://roxanneardary.com/circuitry/)  
+[Current CIRCUITRY specification](https://roxanneardary.com/circuitry-specification/)  
+CIRCUITRY is a customizable open-source gaming system designed to unite PC-class computing, console convenience, expandable components, and compatibility with established gaming platforms. Its Gaming Interface Module provides a controller-first game library with search, discovery, installation, and launch controls, and its Game Development SDK Module provides tools and multiplayer networking APIs for creating games.
 
-- [**Enchanta Module Specification**](https://github.com/openarsenalspecs/Voice/blob/e39a78fc7fea2d52263179dafe81ed3cb65613d1/Enchanta.md)  
-  [https://roxanneardary.com/enchanta/](https://roxanneardary.com/enchanta/)  
-  AI-powered adventure creation platform for building characters and magical worlds while directing cinematic PG-13 stories through prompts and Director Mode. 
+[**GameCommons**](https://roxanneardary.com/gamecommons/)  
+[Current GameCommons specification](https://roxanneardary.com/gamecommons-specification/)  
+GameCommons establishes a community-governed network of independently hosted gaming environments that can communicate and collaborate without depending on a single centralized platform. Its multiplayer game hosting services include federation, authentication, matchmaking, permissions, administration, analytics, and federated chat for independently operated game servers.
 
-- [**GameCommons Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/a4b553ef7b56913ee733c5b1e50b7c24c2af53ef/GameCommons.md)  
-  [https://roxanneardary.com/gamecommons/](https://roxanneardary.com/gamecommons/)  
-  GameCommons is an open-source, federated multiplayer gaming platform that enables communities to create, host, and connect community-owned game worlds through a modular server ecosystem. It provides shared infrastructure for federation, matchmaking, chat, analytics, funding, rewards, and extensible game modules while allowing independent communities to maintain control of their servers. 
+[**HarmoniX Drive**](https://roxanneardary.com/harmonixdrive/)  
+[Current HarmoniX Drive specification](https://roxanneardary.com/harmonix-drive-specification/)  
+HarmoniX Drive merges musical instrument education with immersive virtual reality racing, making musical execution and rhythmic precision the foundation of competitive vehicle control. Its competitive gameplay uses precision-based instrument performance to control speed, movement, and racing outcomes in immersive virtual worlds.
 
-- [**Infinity Arena Module Specification**](https://github.com/openarsenalspecs/Simulations/blob/0ca58af866ad43706d4a6c3265ed0cfddf874c81/Infinity%20Arena.md)    
-  [https://roxanneardary.com/infinity-arena/](https://roxanneardary.com/infinity-arena/)  
-  Modular fighting game and combat creation platform featuring customizable fighter pairs, DNA-based evolution, combo editors, synergy systems, and community sharing tools.
+[**InceptID**](https://roxanneardary.com/inceptid/)  
+[Current InceptID specification](https://roxanneardary.com/inceptid-specification/)  
+InceptID provides a structured approach to establishing digital authenticity by tracing content creation, attribution, ownership, and subsequent changes throughout an asset's lifecycle. Its Gaming & Virtual Worlds Plugin covers game asset provenance, character and environment design attribution, virtual item provenance, and digital collectible authenticity.
 
-- [**LightQuest Specification**](https://github.com/openarsenalspecs/Blockchain/blob/c56ab143e08b15c7b4ab2fd211d785b809cf5599/LightQuest.md)  
-[https://roxanneardary.com/lightquest/](https://roxanneardary.com/lightquest/)  
-LightQuest is a real-world adventure game where players venture beneath the surface, confront Shadow figures, uncover powerful loot, and complete cooperative quests. Persistent worlds, unique digital assets, federated communities, and a player-driven economy create an evolving adventure where exploration and discovery have lasting consequences.  
+[**Infinity Arena**](https://roxanneardary.com/infinity-arena/)  
+[Current Infinity Arena specification](https://roxanneardary.com/infinity-arena-specification/)  
+Infinity Arena introduces a customizable tag-team combat system where players assemble distinctive fighters, combine specialized abilities, and develop increasingly sophisticated fighting strategies through competition. Its fighter-pair gameplay uses synergy mechanics, assist systems, coordinated combo structures, and DNA-based fighter traits that evolve through play.
 
-- [**Lumina Module Specification**](https://github.com/openarsenalspecs/Wiki/blob/f1e0bf613521ef5d6cc33bccb05b91340eadb7b0/Lumina.md)  
-  [https://roxanneardary.com/lumina/](https://roxanneardary.com/lumina/)  
-  Open-source universal gaming platform that unifies game discovery, creator monetization, secure peer-to-peer trading, and community features across the gaming ecosystem.
+[**LibreSpaceflight**](https://roxanneardary.com/librespaceflight/)  
+[Current LibreSpaceflight specification](https://roxanneardary.com/librespaceflight-specification/)  
+LibreSpaceflight offers an extensible virtual aerospace environment for exploring spacecraft construction, orbital dynamics, navigation, docking procedures, and the challenges of conducting space missions. Its Multiplayer and Collaboration module supports multiple spacecraft, cooperative docking, Mission Control operators, shared mission scenarios, and competitive mission challenges.
 
-- [**Pelagia Module Specification**](https://github.com/openarsenalspecs/Simulations/blob/b3af857f69065ac556805ae2828490f7d0dd4898/Pelagia.md)   
-[https://roxanneardary.com/pelagia/](https://roxanneardary.com/pelagia/)  
-Pelagia is an open, modular specification for creating living ocean worlds through underwater exploration, diving, spearfishing, marine ecosystems, and discovery systems. It provides a framework for developers to build interoperable ocean simulations featuring dynamic environments, wildlife, mapping, treasure, research, conservation, and multiplayer experiences.  
+[**LightQuest**](https://roxanneardary.com/lightquest/)  
+[Current LightQuest specification](https://roxanneardary.com/lightquest-specification/)  
+LightQuest blends location-based exploration with fantasy adventure, inviting players to discover hidden environments, confront supernatural Shadow figures, and uncover collectible artifacts through individual and group quests. Its Quest Module defines main, regional, underground, discovery, Shadow hunt, artifact, cooperative, six-player, and world quests.
 
-- [**SandNet Module Specification**](https://github.com/openarsenalspecs/Wiki/blob/f340b289904a562bbd316e02751be4e0663b82f4/SandNet.md)    
-  [https://roxanneardary.com/sandnet/](https://roxanneardary.com/sandnet/)  
-  Open-source, privacy-first modular game creation and virtual world platform for building, sharing, and collaborating in user-owned environments with visual editors, multiplayer systems, and creator tools.
+[**Lumina**](https://roxanneardary.com/lumina/)  
+[Current Lumina specification](https://roxanneardary.com/lumina-specification/)  
+Lumina creates a unified gateway to the gaming ecosystem, allowing players to discover titles, explore catalogs, and access games distributed across different platforms and services. Its Game Discovery Module provides a central game directory with catalog search and filtering, while its Cloud Gaming and Game Streaming plugins support cloud launching and remote game sessions.
 
-- [**Velyndor Module Specification**](https://github.com/openarsenalspecs/Simulations/blob/ad2df0c09b7a1b37571b36c9f5de69e05172167d/Velyndor.md)    
-  [https://roxanneardary.com/velyndor/](https://roxanneardary.com/velyndor/)  
-  AI-driven MMORPG where players explore, craft, battle, and shape a dynamic living world through dual combat and profession skill systems, procedural content, and evolving environments.
+[**MysteryWeaver**](https://roxanneardary.com/mysteryweaver/)  
+[Current MysteryWeaver specification](https://roxanneardary.com/mysteryweaver-specification/)  
+MysteryWeaver places two players in the roles of complementary investigators who combine specialized knowledge, technological inventions, and logical deduction to unravel interconnected cases and conspiracies. Its cooperative gameplay gives two investigators shared quests, investigation journals, evidence boards, cooperative puzzles, NPC dialogue, and branching narratives.
+
+[**NextEquity**](https://roxanneardary.com/nextequity/)  
+[Current NextEquity specification](https://roxanneardary.com/nextequity-specification/)  
+NextEquity explores the relationship between entrepreneurship, technological advancement, workforce sustainability, and wealth distribution through a strategic business simulation. Its gameplay has players design and evolve businesses in competitive AI-driven markets with rival companies and profit sharing as a competitive strategy.
+
+[**Pelagia**](https://roxanneardary.com/pelagia/)  
+[Current Pelagia specification](https://roxanneardary.com/pelagia-specification/)  
+Pelagia defines a living marine simulation environment in which underwater habitats, aquatic species, ecological relationships, and ocean conditions form the foundation for exploration and discovery. Its multiplayer ocean gameplay includes spearfishing, diving progression, underwater mapping, treasure recovery, crafting, certifications, and specialized skills.
+
+[**PlayForge**](https://roxanneardary.com/playforge/)  
+[Current PlayForge specification](https://roxanneardary.com/playforge-specification/)  
+PlayForge provides an integrated creative environment for designing and producing games through a library of reusable resources, intelligent generation tools, and configurable development systems. Its Game Mechanics and Rules Engine, Visual Game Creation Module, Quest and Narrative Generation Module, Procedural Level Design Module, and Game Integration and Export Module support building complete games from reusable assets and systems.
+
+[**SandNet**](https://roxanneardary.com/sandnet/)  
+[Current SandNet specification](https://roxanneardary.com/sandnet-specification/)  
+SandNet gives creators and communities an open environment for building and operating multiplayer games and virtual spaces with an emphasis on privacy, ownership, and decentralized participation. Its game creation environment includes a visual editor, scripting support, asset management tools, and multiplayer infrastructure for peer-to-peer and dedicated servers.
+
+[**The Evidence Constitution**](https://roxanneardary.com/the-evidence-constitution/)  
+[Current The Evidence Constitution specification](https://roxanneardary.com/the-evidence-constitution-specification/)  
+The Evidence Constitution turns legal reasoning, constitutional interpretation, historical inquiry, and investigative analysis into an interactive experience focused on evaluating competing claims and supporting evidence. Its multiplayer cases support two to four players in distinct cognitive roles, with uncertainty as a core gameplay mechanic and visuals reflecting verified in-game state.
+
+[**Velyndor**](https://roxanneardary.com/velyndor/)  
+[Current Velyndor specification](https://roxanneardary.com/velyndor-specification/)  
+Velyndor creates an expansive multiplayer fantasy universe where evolving environments, character development, tactical encounters, and player-driven communities contribute to a persistent shared world. Its MMO gameplay combines tactical combat, profession skills, AI-generated quests, environments, and narratives, and scalable multiplayer networking.
+
+[**VibraBid**](https://roxanneardary.com/vibrabid/)  
+[Current VibraBid specification](https://roxanneardary.com/vibrabid-specification/)  
+VibraBid delivers a flexible open-source marketplace infrastructure for organizations seeking customizable auction experiences, real-time transactions, and independently branded trading environments. Its VibeGame module provides in-game item auctions, player-to-player trading environments, guild and team auction rooms, tournament auctions, and game server integrations.
 
 ---
 
