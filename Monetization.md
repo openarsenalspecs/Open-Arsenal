@@ -6,65 +6,81 @@ All specifications are released as open standards under the **GNU Affero General
 
 ## Monetization Specs
 
-- [**AdFusionAI Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/8d2d248f99dcfe6bf915518a6e0a4c3d932726b7/AdFusionAI.md)    
-[https://roxanneardary.com/adfusionai/](https://roxanneardary.com/adfusionai/)  
-AdFusionAI is a privacy-first, in-memory AI that analyzes text, images, and video to deliver context-aware ads based on original content. It operates under AGPLv3 licensing to promote open contribution and transparent monetization.  
+[**AdFusionAI**](https://roxanneardary.com/adfusionai/)  
+[Current AdFusionAI specification](https://roxanneardary.com/adfusionai-specification/)  
+A privacy-first advertising engine that analyzes creators' original text, images, and videos in temporary memory to identify content themes, sentiment, intent, and visual context, then generates relevant advertising recommendations without retaining uploaded content or building behavioral profiles. AGPLv3
 
-- [**AdRelevance Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/3967144b16f33c35f629c4f71b1b3259efa256e4/AdRelevance.md)    
-[https://roxanneardary.com/adrelevance/](https://roxanneardary.com/adrelevance/)  
-AdRelevance is a privacy-first contextual advertising engine that uses multimodal AI to understand text, images, and video. It delivers ads based on content meaning rather than user tracking.  
+[**AdRelevance**](https://roxanneardary.com/adrelevance/)  
+[Current AdRelevance specification](https://roxanneardary.com/adrelevance-specification/)  
+A multimodal semantic advertising system that interprets the meaning of content currently being consumed and matches it against semantically indexed advertisements using contextual embeddings and vector similarity, replacing intrusive tracking and keyword-based ad placement with meaning-based relevance.
 
-- [**AnchorID Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/01c3642dfc782496ea7441c2dde962a997ea971e/AnchorID.md)    
-[https://roxanneardary.com/anchorid/](https://roxanneardary.com/anchorid/)  
-AnchorID enables identity-powered sponsorships where creators earn through product-aligned identity, tips, and performance-based brand campaigns. It functions in a privacy-preserving, KYC-compliant ecosystem.  
+[**AnchorID**](https://roxanneardary.com/anchorid/)  
+[Current AnchorID specification](https://roxanneardary.com/anchorid-specification/)  
+An identity-based creator sponsorship ecosystem where verified individuals curate the brands and products associated with their profiles, earn from sponsored impressions and engagement, receive voluntary audience tips, and participate in a marketplace for sponsorship opportunities with transparent financial attribution.
 
-- [**ARCA Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/1bd62c4a3f38c869d1554673af09f107f1cb0188/ARCA.md)    
-[https://roxanneardary.com/arca/](https://roxanneardary.com/arca/)  
-ARCA is a per-user provenance and originality ledger that evaluates content novelty, contribution, and authenticity. It assesses relative to a creator’s own history before enabling monetization.  
+[**ARCA**](https://roxanneardary.com/arca/)  
+[Current ARCA specification](https://roxanneardary.com/arca-specification/)  
+A personal originality and contribution ledger that establishes an immutable creative history for each user, evaluates new submissions against their own previous work, and identifies repetition, reposting, and meaningful original contributions through multimodal fingerprinting, personal originality scoring, and behavioral authenticity analysis.
 
-- [**DividenCity Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/fcc495bf6fe070d69793406026e8ae13d36b5081/DividenCity.md)    
-[https://roxanneardary.com/dividencity/](https://roxanneardary.com/dividencity/)  
-DividenCity enables resource-backed Universal Basic Income by tracking revenue, public resource usage, and surplus budgets. It is licensed under AGPLv3.  
+[**Autonomo**](https://roxanneardary.com/autonomo/)  
+[Current Autonomo specification](https://roxanneardary.com/autonomo-specification/)  
+An independent lending intelligence and underwriting platform that examines financial records, verifies borrower qualifications, evaluates assets and liabilities, and forecasts employment and economic stability to help individuals and private lenders assess loan opportunities, generate agreements, manage repayment, and oversee lending portfolios without relying exclusively on traditional banking institutions.
 
-- [**Econexus Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/19a043748039254c50def01a38047f911d04043b/Econexus.md)  
-[https://roxanneardary.com/econexus/](https://roxanneardary.com/econexus/)  
-Econexus is an AI-driven modular incentive economy engine. It transforms digital systems into contribution-based ecosystems where participation and engagement are directly rewarded.  
+[**Cognisphere**](https://roxanneardary.com/cognisphere/)  
+[Current Cognisphere specification](https://roxanneardary.com/cognisphere-specification/)  
+A downloadable, modular AI environment that automatically adapts to available computing resources and enables users to install, combine, and orchestrate specialized intelligence models for reasoning, research, development, analytics, image generation, audio, and other applications, with expandable plugins and knowledge libraries.
 
-- [**InceptID Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/61ebec428f1ec8cbc5691d90bb525bd56ff72432/InceptID.md)    
-[https://roxanneardary.com/inceptid/](https://roxanneardary.com/inceptid/)  
-InceptID is an open-source AI provenance and authenticity framework. It traces digital media back to its original source and verifies its transformation history across platforms.  
+[**Credence**](https://roxanneardary.com/credence/)  
+[Current Credence specification](https://roxanneardary.com/credence-specification/)  
+A secure peer-to-peer lending marketplace where borrowers and private lenders establish their own financing arrangements, negotiate interest rates and repayment conditions, and coordinate individual or jointly funded loans through mandatory identity verification, two-factor authentication, encrypted financial records, fraud detection, and tamper-evident agreements.
 
-- [**Linkovate Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/9ea38e6421a90eecaa55f954e3b3aee233d4020c/Linkovate.md)  
-[https://roxanneardary.com/linkovate/](https://roxanneardary.com/linkovate/)
-Linkovate is an AI-powered, industry-agnostic innovation and investment matchmaking platform that connects creators, inventors, entrepreneurs, and innovators with investors and strategic partners through intelligent discovery, protected idea submissions, and personalized opportunity matching. Built around creator rights and fair compensation, Linkovate preserves permanent innovator attribution while supporting profit-sharing, licensing, royalties, equity participation, and smart contract-enabled agreements throughout the commercialization process.
+[**DividenCity**](https://roxanneardary.com/dividencity/)  
+[Current DividenCity specification](https://roxanneardary.com/dividencity-specification/)  
+A public wealth distribution framework that converts government-generated revenue from natural resources, publicly owned land, infrastructure, and budget surpluses into recurring dividends for verified residents, with configurable distribution formulas and payment schedules for municipal, state, and national programs. AGPLv3
 
-- [**ListingStream Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/931746c1b56b93471d1634a93a66a674d83a2a37/ListingStream.md)    
-[https://roxanneardary.com/listingstream/](https://roxanneardary.com/listingstream/)  
-ListingStream is an open source, AGPL-3.0+ licensed visual commerce platform. It uses AI-assisted, human-in-the-loop workflows to create compliant, pixel-preserving product placements in photographs for real estate and other industries.
+[**Econexus**](https://roxanneardary.com/econexus/)  
+[Current Econexus specification](https://roxanneardary.com/econexus-specification/)  
+An AI-driven economic restructuring engine that deconstructs existing business models, games, and digital platforms to identify how value is generated and distributed, then rebuilds their incentive systems around measurable participation using specialized AI agents, contribution mining, customizable bounties, interactive advertising, and economic stability simulations.
 
-- [**Open Ad Intelligence Network (OAIN) Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/823204666b4d43a903b77dd4665d75c63f178bf2/Open%20Ad%20Intelligence%20Network.md)    
-[https://roxanneardary.com/open-ad-intelligence-network/](https://roxanneardary.com/open-ad-intelligence-network/)  
-OAIN is an open-source AI-powered advertising intelligence system that enables automated ad creation, cross-platform tracking, predictive optimization, and transparent revenue sharing. It operates across contributors under AGPLv3.  
+[**InceptID**](https://roxanneardary.com/inceptid/)  
+[Current InceptID specification](https://roxanneardary.com/inceptid-specification/)  
+A cross-platform digital media provenance framework that reconstructs the origin and transformation history of images, video, audio, and text through multimodal fingerprinting, content lineage graphs, and embedded steganographic metadata designed to preserve creator attribution and production information even after content is compressed, edited, or redistributed.
 
-- [**OpenShare Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/a6ee16fce1893e3d38ca98f0d053adc2929dd4d5/OpenShare.md)    
-[https://roxanneardary.com/openshare/](https://roxanneardary.com/openshare/)  
-OpenShare is a platform helping subscription businesses adopt equitable profit-sharing with AI guidance. It is licensed under AGPLv3.  
+[**Linkovate**](https://roxanneardary.com/linkovate/)  
+[Current Linkovate specification](https://roxanneardary.com/linkovate-specification/)  
+An innovation and investment exchange connecting independent inventors, entrepreneurs, creators, and organizations with investors and strategic partners through protected idea discovery, AI-assisted opportunity development, intelligent matchmaking, and programmable agreements for ownership, royalties, equity, milestone funding, and long-term profit participation.
 
-- [**PixPay Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/9e68179c3d3ca596ac3f0cf7d1458b6e833c0de9/PixPay.md)    
-[https://roxanneardary.com/pixpay/](https://roxanneardary.com/pixpay/)  
-PixPay is a pay-per-share advertising platform that rewards users for sharing images and videos. It includes analytics and privacy protections under AGPLv3.  
+[**ListingStream**](https://roxanneardary.com/listingstream/)  
+[Current ListingStream specification](https://roxanneardary.com/listingstream-specification/)  
+A constraint-based visual commerce platform that enables sponsored product placements inside designated regions of existing photographs while preserving every pixel outside the approved insertion areas. Designed initially for real estate marketing, it introduces shared advertising revenue opportunities for property owners and listing professionals through mandatory human review and approval of every placement.
 
-- [**ProvenArt Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/9524c9971cf4745e40749c9b0ab624140e79e14b/ProvenArt.md)    
-[https://roxanneardary.com/provenart/](https://roxanneardary.com/provenart/)  
-ProvenArt is a platform allowing creators to securely monetize verified content. It features fair revenue distribution under AGPLv3.  
+[**Medvora**](https://roxanneardary.com/medvora/)  
+[Current Medvora specification](https://roxanneardary.com/medvora-specification/)  
+An independent health insurance intelligence platform that translates complicated policy documents into understandable coverage comparisons, examines exclusions and benefit limitations, and models realistic annual healthcare expenses using deductibles, copayments, coinsurance, prescription tiers, and out-of-pocket maximums to help individuals and families evaluate their insurance options.
 
-- [**Quantara Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/4b67154bd9b2dd8ce00314b578bea63b293e06cf/Quantara.md)    
-[https://roxanneardary.com/quantara/](https://roxanneardary.com/quantara/)  
-Quantara is a creator-first, open-source advertising platform. Businesses create campaigns and creators choose what they want to promote across digital channels.  
+[**Open Ad Intelligence Network (OAIN)**](https://roxanneardary.com/open-ad-intelligence-network/)  
+[Current Open Ad Intelligence Network (OAIN) specification](https://roxanneardary.com/open-ad-intelligence-network-specification/)  
+An open advertising infrastructure that combines AI-generated campaign assets, predictive creative scoring, cross-platform ad attribution, invisible watermarking, performance analytics, and automated campaign optimization, while distributing revenue among the businesses, creators, publishers, and contributors responsible for advertising performance. AGPLv3
 
-- [**YieldGrid Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/3044ac17ad38861696b7828b7249a8c65758f345/YieldGrid.md)  
-[https://roxanneardary.com/yieldgrid/](https://roxanneardary.com/yieldgrid/)  
-YieldGrid is an open-source participation economy framework that uses standardized contribution tracking and AI-driven analysis. It ensures fair, transparent, and equal-pay-based rewards for verified user participation across any industry.
+[**OpenShare**](https://roxanneardary.com/openshare/)  
+[Current OpenShare specification](https://roxanneardary.com/openshare-specification/)  
+An AI-guided business transformation platform that helps subscription-based companies transition toward equitable profit-sharing by analyzing organizational finances, workforce contributions, and customer engagement, developing customized compensation structures, identifying pay disparities, and providing implementation guidance and ongoing financial performance monitoring.
+
+[**PixPay**](https://roxanneardary.com/pixpay/)  
+[Current PixPay specification](https://roxanneardary.com/pixpay-specification/)  
+An advertiser-supported image generation and sharing economy that explores unlimited free AI image creation funded through integrated brand sponsorships, contextual product placements, and sponsored visual content, with opportunities to reward users for distributing branded images and videos across their social networks. AGPLv3
+
+[**ProvenArt**](https://roxanneardary.com/provenart/)  
+[Current ProvenArt specification](https://roxanneardary.com/provenart-specification/)  
+A creator-owned digital rights and monetization framework that allows artists to register original human-created works and attach verifiable authorship, copyright claims, licensing permissions, pricing, and revenue conditions directly to their media, enabling existing social networks, websites, and hosting services to distribute and monetize authenticated creative works without operating their own marketplaces.
+
+[**Quantara**](https://roxanneardary.com/quantara/)  
+[Current Quantara specification](https://roxanneardary.com/quantara-specification/)  
+A creator-controlled advertising marketplace where businesses publish product campaigns with defined budgets and compensation terms while creators independently choose participating brands, advertising categories, and placement formats, with support for website banners, newsletters, social media promotions, affiliate-style product cards, and performance-based sponsorship arrangements.
+
+[**YieldGrid**](https://roxanneardary.com/yieldgrid/)  
+[Current YieldGrid specification](https://roxanneardary.com/yieldgrid-specification/)  
+A universal contribution accounting and compensation framework that converts verified work, participation, moderation, content creation, and other measurable activities into standardized reward units, using AI-assisted payout recommendations, multiple payment methods, transparent earnings dashboards, and community-driven governance to establish equal compensation for equivalent contributions across industries.  
 
 ---
 
