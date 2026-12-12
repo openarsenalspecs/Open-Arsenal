@@ -454,6 +454,7 @@ Open-Arsenal-Index/
     - [Governance](https://github.com/openarsenalspecs/Open-Arsenal/blob/8024470a5ae80eb85afc7289ccfb30ca1e2374d8/Governance.md)
     - [Large Language Models](https://github.com/openarsenalspecs/Open-Arsenal/blob/05c7d49ded6e0a13eb984ee0d9bcebb580f872fc/Large%20Language%20Models.md)  
     - [Multi-Agent Systems](https://github.com/openarsenalspecs/Open-Arsenal/blob/84362c30689428657ae4c5a5d0edc2a2de46b79b/Multi-Agent%20Systems.md)
+    - [Predicition](https://github.com/openarsenalspecs/Open-Arsenal/blob/c993f19c67b20f6e227099331e1251f2bcc80260/Prediction.md)  
     - [Provenance](https://github.com/openarsenalspecs/Open-Arsenal/blob/d880e6e9eaf9c3335ee6546d7a70685748b61c9d/Provenance.md)  
     - [Reasoning](https://github.com/openarsenalspecs/Open-Arsenal/blob/900dee708e6ca13917791c6ebfd4ccdc15974f3e/Reasoning.md)
     - [Search](https://github.com/openarsenalspecs/Open-Arsenal/blob/4adbec1c6e0faf84e8938d17fd46b26857dcf9ce/Search.md)
