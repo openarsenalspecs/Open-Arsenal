@@ -1,4 +1,4 @@
-# Cryptograph Specifications
+# Cryptography Specifications
 
 Cryptography Specifications establish the foundations for secure, verifiable, and privacy-preserving digital infrastructure. They address the protection of sensitive information, secure identity and authentication, encrypted communications, cryptographic signatures, data integrity, key management, and tamper-evident records. Through modular architectures and interoperable security standards, these specifications support applications ranging from financial systems and digital identity to cloud storage, communications, governance, and artificial intelligence.
 
