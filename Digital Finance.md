@@ -1,0 +1,249 @@
+# Open Arsenal Digital Finance Specifications
+
+These systems collectively define a new class of financial infrastructure built around deterministic computation, auditability, and programmable capital logic. Instead of treating financial services as isolated tools—banking, payments, custody, taxation, and market analysis—they are restructured as interoperable layers within a unified operating model. Each layer is designed to translate real-world economic activity into verifiable state changes, enabling capital flows, compliance rules, and valuation models to be executed with precision, traceability, and minimal ambiguity. The result is a framework where financial behavior can be simulated, enforced, and audited as structured computation rather than interpreted through fragmented institutional systems.
+
+Across the broader ecosystem, emphasis is placed on transparency, cryptographic integrity, and AI-assisted decision orchestration for both individuals and institutions. Identity, intent, and financial state are treated as continuous, governed systems rather than static accounts, allowing for adaptive allocation, risk modeling, and long-horizon planning across multiple economic environments. These systems are designed to be composable, enabling organizations to integrate only the components they require while maintaining full interoperability with the rest of the stack. A Specification Branding License is available and may be negotiated for organizations seeking attribution-free licensing, allowing for private or white-labeled deployment under agreed terms while preserving the structural integrity of the underlying specifications.
+
+### Specification FAQs
+
+**The Open Arsenal specifications are designed as foundations, not disposable products.** They define reusable architectures that can be implemented, extended, combined, modified, and adapted to changing technologies and real-world requirements. Modular design allows individual capabilities to evolve without forcing an entire system to be replaced, while vendor-neutral architecture helps preserve independence and interoperability.
+
+**Long-term infrastructure requires long-term thinking.** Open-source licensing encourages examination, reuse, modification, and collaboration, while perpetual commercial licensing can provide organizations with lasting rights to deploy a specification without making foundational infrastructure dependent on recurring licensing renewals. The objective is to create technological foundations that can remain useful as companies, technologies, platforms, and business models change.
+
+1. [Understanding the Specifications](https://roxanneardary.com/understanding-the-specifications/)
+2. [How the Specifications Are Designed](https://roxanneardary.com/how-the-specifications-are-designed/)
+3. [Building From a Specification](https://roxanneardary.com/building-from-a-specification/)
+4. [Why Modularity Matters for the Future](https://roxanneardary.com/why-modularity-matters-for-the-future/)
+5. [Interoperability and Independence](https://roxanneardary.com/interoperability-and-independence/)
+6. [Open Source and Licensing](https://roxanneardary.com/open-source-and-licensing/)
+7. [Perpetual Licensing](https://roxanneardary.com/perpetual-licensing/)
+8. [The Bigger Vision](https://roxanneardary.com/the-bigger-vision/)
+9. [Specification Branding License](https://roxanneardary.com/specification-branding-license/)  
+
+## Digital Finance Specs
+
+[**Altius Capital OS**](https://roxanneardary.com/altius-capital-os/)  
+[Current Altius Capital OS specification](https://roxanneardary.com/altius-capital-os-specification/)  
+A modular financial operating system that transforms tax codes, regulatory rules, and custody constraints into a deterministic, auditable capital computation engine.
+
+[**BalanceForward**](https://roxanneardary.com/balanceforward/)  
+[Current BalanceForward specification](https://roxanneardary.com/balanceforward-specification/)  
+An open source deterministic financing specification that helps businesses create sustainable debt-refinancing solutions based on income, cost of living, repayment capacity, and qualifying collateral.
+
+[**BalanceSeal**](https://roxanneardary.com/balanceseal/)  
+[Current BalanceSeal specification](https://roxanneardary.com/balanceseal-specification/)  
+A cryptographic audit and termination snapshot system for cryptocurrency exchanges and wallets that generates verifiable final-state balance reports with time-frozen valuation and tamper-evident integrity. AGPLv3
+
+[**CashOps**](https://roxanneardary.com/cashops/)  
+[Current CashOps specification](https://roxanneardary.com/cashops-specification/)  
+A modular AI personal finance optimizer that maximizes safe cash yield while protecting liquidity, payment timing, and financial obligations.
+
+[**CapitalScope**](https://roxanneardary.com/capitalscope/)  
+[Current CapitalScope specification](https://roxanneardary.com/capitalscope-specification/)  
+An open source specification for AI-assisted venture financing with deterministic lending, risk scoring, business analysis, cost validation, and predictable repayment.
+
+[**CapitalVault**](https://roxanneardary.com/capitalvault/)  
+[Current CapitalVault specification](https://roxanneardary.com/capitalvault-specification/)  
+A locally hosted, secure, open source financial intelligence and automation system designed to manage banking instructions, financial goals, account limits, financial products, and human-controlled financial decisions.
+
+[**CryptoCradle**](https://roxanneardary.com/cryptocradle/)  
+[Current CryptoCradle specification](https://roxanneardary.com/cryptocradle-specification/)  
+Global startup accelerator for fractional investments, multi-currency funding, and blockchain equity tracking. AGPLv3
+
+[**CompDesigner**](https://roxanneardary.com/compdesigner/)  
+[Current CompDesigner specification](https://roxanneardary.com/compdesigner-specification/)  
+An AI-driven compensation design and optimization specification focused on lawful tax efficiency, employee economic value, benefits, wealth building, compliance, and employer compensation strategy.
+
+[**Crystal Ledger**](https://roxanneardary.com/crystal-ledger/)  
+[Current Crystal Ledger specification](https://roxanneardary.com/crystal-ledger-specification/)  
+An open-source custodial financial infrastructure system built for verifiable transparency, Bitcoin-first treasury management, and immutable, cryptographically auditable accounting.
+
+[**ExitCompute**](https://roxanneardary.com/exitcompute/)  
+[Current ExitCompute specification](https://roxanneardary.com/exitcompute-specification/)  
+AI platform combining macroeconomic signals and portfolio risk models for financial decision-making. AGPLv3
+
+[**Explorer Capital**](https://roxanneardary.com/explorer-capital/)  
+[Current Explorer Capital specification](https://roxanneardary.com/explorer-capital-specification/)  
+A deterministic financing specification for approved World Expedition Program participants, featuring equal principal and interest payments, a two-year interest-free delay, and early repayment that eliminates future interest.
+
+[**FinAxis**](https://roxanneardary.com/finaxis/)  
+[Current FinAxis specification](https://roxanneardary.com/finaxis-specification/)  
+An AI-powered lending regulatory intelligence specification that helps financial businesses navigate federal, state, and local lending laws, licensing, disclosures, compliance, and risk.
+
+[**FiniteTerm**](https://roxanneardary.com/finiteterm/)  
+[Current FiniteTerm specification](https://roxanneardary.com/finiteterm-specification/)  
+A modular open source specification for deterministic financing across industries and products, providing financing you can model through defined terms, affordability, payments, costs, and lifecycle rules.
+
+[**FiscalTruth**](https://roxanneardary.com/fiscaltruth/)  
+[Current FiscalTruth specification](https://roxanneardary.com/fiscaltruth-specification/)  
+An open-source civic watchdog and whistleblower platform that tracks public spending, detects financial anomalies, and empowers citizens with full transparency into how tax dollars are allocated and used. AGPLv3
+
+[**FuturePathway**](https://roxanneardary.com/futurepathway/)  
+[Current FuturePathway specification](https://roxanneardary.com/futurepathway-specification/)  
+An open source specification for deterministic education financing based on average starting salaries, career pathways, AI-assisted school discovery, and transparent lending rules.
+
+[**Generations Forward**](https://roxanneardary.com/generations-forward/)  
+[Current Generations Forward specification](https://roxanneardary.com/generations-forward-specification/)  
+An innovative senior financial security and generational wealth program that combines individually funded irrevocable trusts, structured financial support, life insurance policy acquisitions, and protected beneficiary trusts to create lasting opportunities for future generations.
+
+[**HarvestWise**](https://roxanneardary.com/harvestwise/)  
+[Current HarvestWise specification](https://roxanneardary.com/harvestwise-specification/)  
+An open-source AI-powered investment and tax optimization platform that identifies tax-saving opportunities, monitors multiple brokerage accounts, evaluates investment risks, analyzes financial developments, and delivers tax-aware insights while keeping every financial transaction under human control.
+
+[**Internal Credit**](https://roxanneardary.com/internal-credit/)  
+[Current Internal Credit specification](https://roxanneardary.com/internal-credit-specification/)  
+An AI-powered modular financial platform that enables users to borrow against their own savings while continuing to earn returns on deposited capital.
+
+[**JubileeLoan**](https://roxanneardary.com/jubileeloan/)  
+[Current JubileeLoan specification](https://roxanneardary.com/jubileeloan-specification/)  
+A deterministic financing specification for refinancing school loans that have exceeded 15 years in repayment, applying a one-time 1% interest charge, preserving the existing payment, limiting repayment to 10 years, and requiring a debt jubilee for any remaining eligible balance.
+
+[**LatticePay**](https://roxanneardary.com/latticepay/)  
+[Current LatticePay specification](https://roxanneardary.com/latticepay-specification/)  
+An open-source, encrypted, local-first payment infrastructure designed to enable private, merchant-owned commerce without surveillance or centralized control.
+
+[**LivingTrust Standard**](https://roxanneardary.com/livingtrust-standard/)  
+[Current LivingTrust Standard specification](https://roxanneardary.com/livingtrust-standard-specification/)  
+An open source specification for modular living trusts focused on stable income, capital preservation, predictable distributions, cost-of-living support, beneficiary succession, and generational continuity.
+
+[**LoanSphere**](https://roxanneardary.com/loansphere/)  
+[Current LoanSphere specification](https://roxanneardary.com/loansphere-specification/)  
+An open source lending specification that provides a modular framework for creating, managing, and connecting configurable loan programs across financial systems.
+
+[**MicroPatron**](https://roxanneardary.com/micropatron/)  
+[Current MicroPatron specification](https://roxanneardary.com/micropatron-specification/)  
+An open-source tipping platform supporting fiat currencies and cryptocurrencies, with AI-assisted accounting, automatic currency conversion, tax calculations, and IRS reporting to help creators receive support without the guesswork.
+
+[**Nest Intelligence**](https://roxanneardary.com/nest-intelligence/)  
+[Current Nest Intelligence specification](https://roxanneardary.com/nest-intelligence-specification/)  
+An open source AI-powered home affordability platform that analyzes income, expenses, assets, lifestyle, and local costs to provide transparent homeownership guidance.
+
+[**Nexa: Continuity Engine**](https://roxanneardary.com/nexa/)  
+[Current Nexa: Continuity Engine specification](https://roxanneardary.com/nexa-specification/)  
+A generational wealth operating system for structuring, simulating, and governing long-term financial systems through programmable trust logic and multi-generational continuity modeling.
+
+[**OpenLeverage Lab**](https://roxanneardary.com/openleverage-lab/)  
+[Current OpenLeverage Lab specification](https://roxanneardary.com/openleverage-lab-specification/)  
+An open-source financial simulation engine that forecasts leverage outcomes, margin risk, and portfolio behavior under real-world market uncertainty.
+
+[**Orvian**](https://roxanneardary.com/orvian/)  
+[Current Orvian specification](https://roxanneardary.com/orvian-specification/)  
+AI-driven personal financial operating system that organizes money into intelligent envelopes for budgeting, goals, and tax automation over existing bank accounts.
+
+[**PayHarbor**](https://roxanneardary.com/payharbor/)  
+[Current PayHarbor specification](https://roxanneardary.com/payharbor-specification/)  
+An open-source, secure, encrypted payment platform providing merchant payment processing, peer-to-peer transfers, digital wallets, and comprehensive financial infrastructure without PayHarbor-imposed transaction fees.
+
+[**Paystead**](https://roxanneardary.com/paystead/)  
+[Current Paystead specification](https://roxanneardary.com/paystead-specification/)  
+A locally hosted financial platform providing unified multi-bank management, bill payment, statement processing, check writing, and AI-assisted financial operations with human control.
+
+[**PayTerrain**](https://roxanneardary.com/payterrain/)  
+[Current PayTerrain specification](https://roxanneardary.com/payterrain-specification/)  
+Tracks real wages and cost-of-living adjustments, providing analytics for fair compensation. AGPLv3
+
+[**PrePayGuard**](https://roxanneardary.com/prepayguard/)  
+[Current PrePayGuard specification](https://roxanneardary.com/prepayguard-specification/)  
+An open source AI specification for keeping payments on time through proactive bill monitoring, payment deadline intelligence, account balance coordination, overdraft prevention, and human-controlled financial automation.
+
+[**PrincipalPath**](https://roxanneardary.com/principalpath/)  
+[Current PrincipalPath specification](https://roxanneardary.com/principalpath-specification/)  
+A deterministic mortgage refinancing specification that uses fixed interest calculations, accelerated principal repayment, and transparent qualification requirements for eligible primary residences.
+
+[**ProofRail**](https://roxanneardary.com/proofrail/)  
+[Current ProofRail specification](https://roxanneardary.com/proofrail-specification/)  
+An open-source, trust-native financial infrastructure protocol designed for real-time, programmable, and verifiable money movement through Proof-Powered Finance.
+
+[**PublicLaunch**](https://roxanneardary.com/publiclaunch/)  
+[Current PublicLaunch specification](https://roxanneardary.com/publiclaunch-specification/)  
+An open-source AI-powered market intelligence platform that quantifies market behavior through historical analysis, manipulation-risk assessment, IPO research, social hype detection, and probabilistic outcome modeling for stocks, cryptocurrencies, and public market launches.
+
+[**QuantumSettle**](https://roxanneardary.com/quantumsettle/)  
+[Current QuantumSettle specification](https://roxanneardary.com/quantumsettle-specification/)  
+An AI-driven financial operating system for stable, denomination-guaranteed settlement and intelligent liquidity management across volatile global markets.
+
+[**SharedRail**](https://roxanneardary.com/sharedrail/)  
+[Current SharedRail specification](https://roxanneardary.com/sharedrail-specification/)  
+An open-source, federated payment infrastructure that enables secure, identity-based, multi-currency transactions with modular compliance, AI-assisted intent verification, and instant global settlement.
+
+[**SmartVault**](https://roxanneardary.com/smartvault-2/)  
+[Current SmartVault specification](https://roxanneardary.com/smartvault-specification/)  
+An AI-powered, open-source core banking platform combining advanced encryption, intelligent financial management, and operational transparency for mutual savings banks.
+
+[**Soluna Finance OS**](https://roxanneardary.com/soluna-finance-os/)  
+[Current Soluna Finance OS specification](https://roxanneardary.com/soluna-finance-os-specification/)  
+A financial operating system that unifies insured liquidity across institutions through account abstraction, AI-driven allocation, and continuous identity-based financial orchestration.
+
+[**Solvra**](https://roxanneardary.com/solvra/)  
+[Current Solvra specification](https://roxanneardary.com/solvra-specification/)  
+A transparent engine for controlled amortization that models loans using a capped-interest system and evenly distributed payments across the full term.
+
+[**TaxLensUS**](https://roxanneardary.com/taxlensus/)  
+[Current TaxLensUS specification](https://roxanneardary.com/taxlensus-specification/)  
+An open-source AI system that analyzes U.S. corporate tax filings and economic data to estimate how tax policy changes impact small businesses.
+
+[**The Open Work System**](https://roxanneardary.com/the-open-work-system/)  
+[Current The Open Work System specification](https://roxanneardary.com/the-open-work-system-specification/)  
+An AI-driven coordination and incentive protocol for open-source development that measures contributions, prevents duplication, and distributes pooled funding based on verified impact.
+
+[**Trevanta**](https://roxanneardary.com/trevanta/)  
+[Current Trevanta specification](https://roxanneardary.com/trevanta-specification/)  
+A bank-independent government financial infrastructure specification for payment processing, revenue collection, treasury management, fraud prevention, reconciliation, and public financial transparency.
+
+[**TrustCard**](https://roxanneardary.com/trustcard/)  
+[Current TrustCard specification](https://roxanneardary.com/trustcard-specification/)  
+An open-source privacy-first digital wallet and universal payment platform built with end-to-end encryption, secure authentication, and transparent financial infrastructure.
+
+[**TrustTip**](https://roxanneardary.com/trusttip/)  
+[Current TrustTip specification](https://roxanneardary.com/trusttip-specification/)  
+A cross-platform, audit-grade tipping and attribution system that links every digital tip to its exact source content, reason, and structured financial record.
+
+[**Vantor**](https://roxanneardary.com/vantor/)  
+[Current Vantor specification](https://roxanneardary.com/vantor-specification/)  
+A deterministic capital routing system that converts explicit user-defined financial intent into structured, rule-validated, deposit-only execution instructions.
+
+[**Vestique**](https://roxanneardary.com/vestique/)  
+[Current Vestique specification](https://roxanneardary.com/vestique-specification/)  
+An AI-powered investment intelligence platform that delivers comprehensive ETF research, financial analysis, risk assessment, portfolio monitoring, and evidence-based investment recommendations to support informed decision-making and capital preservation.
+
+[**Wealth Continuum**](https://roxanneardary.com/wealth-continuum/)  
+[Current Wealth Continuum specification](https://roxanneardary.com/wealth-continuum-specification/)  
+An AGPL-3.0+ licensed AI-powered research platform focused on transparency, ownership quality, governance, and generational wealth analysis for private banks, credit unions, cooperatives, mutual institutions, and other long-term stewards of capital.  
+
+---
+
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - [https://roxanneardary.com/](https://roxanneardary.com/)
+
+### Optional
+
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  - Buy the Basket: [https://roxanneardary.com/digital-finance/](https://roxanneardary.com/digital-finance/)     
+
+Purchasing a Specification Basket grants the purchaser a perpetual license for attribution-free use of every existing specification included within that category, as well as any additional specifications subsequently added to the category.   
+
+---
+
+  ## License & Notice Requirements
+
+Open Arsenal Digital Finance Specifications are released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.  By contributing to any Open Arsenal project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+- Open Arsenal Digital Finance specifications are free to use with attribution. A Specification Branding License can be negotiated upon request.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
+  Any update that adds new contributors or modifies attribution should also update `notice.md`. 
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
+- Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.
+
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
