@@ -450,6 +450,7 @@ Open-Arsenal-Index/
     - [AI Agent Frameworks](https://github.com/openarsenalspecs/Open-Arsenal/blob/81bc71fe199862a1e6fe2c242f185cc959561c28/AI%20Agent%20Frameworks.md)  
     - [AI Retrieval](AI%20Retrieval.md)
     - [Analytics](https://github.com/openarsenalspecs/Open-Arsenal/blob/4e05674897a3bdcfbe4a397b4a8310dbe24742a9/Analytics.md)
+    - [Benchmarking](https://github.com/openarsenalspecs/Open-Arsenal/blob/8d4cbd361a141f03f95340c5a743c806c33ef4bc/Benchmarking.md)  
     - [Edge AI](https://github.com/openarsenalspecs/Open-Arsenal/blob/c7388a6c4961cfcb0a8e0d3224f8ab109e5cdc24/Edge%20AI.md)
     - [Governance](https://github.com/openarsenalspecs/Open-Arsenal/blob/8024470a5ae80eb85afc7289ccfb30ca1e2374d8/Governance.md)
     - [Large Language Models](https://github.com/openarsenalspecs/Open-Arsenal/blob/05c7d49ded6e0a13eb984ee0d9bcebb580f872fc/Large%20Language%20Models.md)  
