@@ -227,7 +227,7 @@ Purchasing a Specification Basket grants the purchaser a perpetual license for a
 
 ## License & Notice Requirements
 
-AI Retrieval Specifications are released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+AI Agent Framework Specifications are released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
 By contributing to any project, you agree that your contributions will also be released under this license.
 
 Please note the following:
@@ -235,7 +235,7 @@ Please note the following:
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
   **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
-- Open Arsenal AI Retrieval specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request. 
+- Open Arsenal AI Agent Framework specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request. 
 - The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
   Any update that adds new contributors or modifies attribution should also update `notice.md`. 
 - When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
