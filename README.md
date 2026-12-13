@@ -448,7 +448,7 @@ Open-Arsenal-Index/
 - Components/
     - [Agent](https://github.com/openarsenalspecs/Open-Arsenal/blob/846c1af21f0f451a4c6d1edad3eab4f9f5bf7e35/Agent.md)  
     - [AI Agent Frameworks](https://github.com/openarsenalspecs/Open-Arsenal/blob/258ff49a31bcce4d2bc81cd31c1bde7ed6588771/AI%20Agent%20Frameworks.md)   
-    - [AI Retrieval](AI%20Retrieval.md)
+    - [AI Retrieval](https://github.com/openarsenalspecs/Open-Arsenal/blob/827df6aa97b692bfb6706308b8e717f9b0fcfd29/AI%20Retrieval.md)
     - [Analytics](https://github.com/openarsenalspecs/Open-Arsenal/blob/4e05674897a3bdcfbe4a397b4a8310dbe24742a9/Analytics.md)
     - [Benchmarking](https://github.com/openarsenalspecs/Open-Arsenal/blob/8d4cbd361a141f03f95340c5a743c806c33ef4bc/Benchmarking.md)
     - [Cryptography](https://github.com/openarsenalspecs/Open-Arsenal/blob/b4f0df933841f20cc5606fe59faf75f24d20b294/Cryptography.md)  
