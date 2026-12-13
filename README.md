@@ -449,7 +449,7 @@ Open-Arsenal-Index/
     - [Agent](https://github.com/openarsenalspecs/Open-Arsenal/blob/bc58a5b55cd605d1bb73e5c6cfe6ac860e7ab001/Agent.md)  
     - [AI Agent Frameworks](https://github.com/openarsenalspecs/Open-Arsenal/blob/258ff49a31bcce4d2bc81cd31c1bde7ed6588771/AI%20Agent%20Frameworks.md)   
     - [AI Retrieval](https://github.com/openarsenalspecs/Open-Arsenal/blob/827df6aa97b692bfb6706308b8e717f9b0fcfd29/AI%20Retrieval.md)
-    - [Analytics](https://github.com/openarsenalspecs/Open-Arsenal/blob/4e05674897a3bdcfbe4a397b4a8310dbe24742a9/Analytics.md)
+    - [Analytics](https://github.com/openarsenalspecs/Open-Arsenal/blob/0097df385ef1dcb820587bca5bd8b49ecc6c1860/Analytics.md)  
     - [Benchmarking](https://github.com/openarsenalspecs/Open-Arsenal/blob/8d4cbd361a141f03f95340c5a743c806c33ef4bc/Benchmarking.md)
     - [Cryptography](https://github.com/openarsenalspecs/Open-Arsenal/blob/b4f0df933841f20cc5606fe59faf75f24d20b294/Cryptography.md)  
     - [Edge AI](https://github.com/openarsenalspecs/Open-Arsenal/blob/c7388a6c4961cfcb0a8e0d3224f8ab109e5cdc24/Edge%20AI.md)
