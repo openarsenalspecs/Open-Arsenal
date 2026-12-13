@@ -1,3 +1,11 @@
+# Open Arsenal  AI and the Autombile Specifications
+
+The **AI and the Automobile** collection defines a set of specifications for embedding AI into modern automotive systems, reframing vehicles as software-driven platforms where intelligence operates across sensing, decision-making, navigation, and energy systems. It highlights the move toward real-time, safety-critical computing architectures that replace fixed mechanical behavior with adaptable, continuously updated software logic.
+
+Across the specifications, the focus is on building automotive AI through open, interoperable frameworks supported by rigorous safety engineering. This includes shared development practices, simulation-based testing, validation pipelines, and human oversight to manage uncertainty and edge cases. Together, the system is designed as a layered model of autonomy, redundancy, diagnostics, and secure updates to enable dependable large-scale deployment.
+
+All specifications are released under the GNU Affero General Public License v3.0 (AGPL-3.0+) and are available for free use, provided the required attribution under Section 7 of the license is maintained. For organizations requiring attribution-free deployment, a Specification Branding License is available. Pricing is determined by the specification type, deployment scope, and the size of the network in which the specification is deployed.
+
 ### Specification FAQs
 
 **The Open Arsenal specifications are designed as foundations, not disposable products.** They define reusable architectures that can be implemented, extended, combined, modified, and adapted to changing technologies and real-world requirements. Modular design allows individual capabilities to evolve without forcing an entire system to be replaced, while vendor-neutral architecture helps preserve independence and interoperability.
