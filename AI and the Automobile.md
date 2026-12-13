@@ -1,4 +1,4 @@
-# Open Arsenal  AI and the Autombile Specifications
+# Open Arsenal  AI and the Automobile Specifications
 
 The **AI and the Automobile** collection defines a set of specifications for embedding AI into modern automotive systems, reframing vehicles as software-driven platforms where intelligence operates across sensing, decision-making, navigation, and energy systems. It highlights the move toward real-time, safety-critical computing architectures that replace fixed mechanical behavior with adaptable, continuously updated software logic.
 
