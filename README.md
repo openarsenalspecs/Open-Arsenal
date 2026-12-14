@@ -478,7 +478,7 @@ Open-Arsenal-Index/
     - [Cryptocurrency](https://github.com/openarsenalspecs/Open-Arsenal/blob/6021123e1bd23a118a0d1fcac0896fb986fce84e/Cryptocurrency.md)  
     - [CyberSecurity](https://github.com/openarsenalspecs/Open-Arsenal/blob/8b73b6b34052be369fdf0220450d3178e123d23c/Cybersecurity.md)
     - [Deterministic Financing](https://github.com/openarsenalspecs/Open-Arsenal/blob/9fde15a056743e9da3829113831ca5e3c0722e66/Deterministic%20Financing.md)    
-    - [Education](https://github.com/openarsenalspecs/Open-Arsenal/blob/1988118f38cb8bec1f73cda40425100b748b2f80/Education.md)  
+    - [Education](https://github.com/openarsenalspecs/Open-Arsenal/blob/701f036fadb5a590a4a471bdcef7a2136731a10e/Education.md)    
     - [Games](https://github.com/openarsenalspecs/Open-Arsenal/blob/bde35251b12caa1957507f0d326146b5e97cbd30/Games.md)
     - [Legal Specifications/](https://github.com/openarsenalspecs/Legal)
     - [Manufacturing](https://github.com/openarsenalspecs/Open-Arsenal/blob/58bb5a9311e3e18f6ffe43a9d100210ac64c7e83/Manufacturing.md)  
