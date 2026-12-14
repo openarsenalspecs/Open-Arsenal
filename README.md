@@ -532,16 +532,13 @@ All Open Arsenal specifications are released under the GNU Affero General Public
 
 ## Specification Categories
 
-- **AI Infrastructure**  
-  [https://roxanneardary.com/ai-infrastructure/](https://roxanneardary.com/ai-infrastructure/)  
+- [**AI Infrastructure**](https://roxanneardary.com/ai-infrastructure/)  
   This category covers open-source AI infrastructure for governments and organizations, focusing on transparency, cost-efficiency, and independence from vendors. It emphasizes reusable components for public services with strong human oversight and ethical design.
 
-- **Automotive (AI and the Automobile)**  
-  [https://roxanneardary.com/ai-and-the-automobile/](https://roxanneardary.com/ai-and-the-automobile/)  
+- [**Automotive (AI and the Automobile)**](https://roxanneardary.com/ai-and-the-automobile/)  
   Focuses on AI-driven automotive software, safety systems, and open-source mobility solutions. Projects address autonomous features, energy optimization, and reliable vehicle intelligence with human oversight.
 
-- **Blockchain**  
-  [https://roxanneardary.com/blockchain/](https://roxanneardary.com/blockchain/)  
+- [**Blockchain**](https://roxanneardary.com/blockchain/)  
   Dedicated to blockchain applications for trust, transparency, and auditability in public systems. Covers voting, finance, supply chains, and records management using open-source tools to minimize fraud and lock-in.
 
 - **Civic Technology**  
