@@ -452,7 +452,7 @@ Open-Arsenal-Index/
     - [Analytics](https://github.com/openarsenalspecs/Open-Arsenal/blob/0097df385ef1dcb820587bca5bd8b49ecc6c1860/Analytics.md)  
     - [Benchmarking](https://github.com/openarsenalspecs/Open-Arsenal/blob/8d4cbd361a141f03f95340c5a743c806c33ef4bc/Benchmarking.md)
     - [Cryptography](https://github.com/openarsenalspecs/Open-Arsenal/blob/b4f0df933841f20cc5606fe59faf75f24d20b294/Cryptography.md)  
-    - [Edge AI](https://github.com/openarsenalspecs/Open-Arsenal/blob/c7388a6c4961cfcb0a8e0d3224f8ab109e5cdc24/Edge%20AI.md)
+    - [Edge AI](https://github.com/openarsenalspecs/Open-Arsenal/blob/633fe8fc08551f72f7535c842b5500a371b6d1d6/Edge%20AI.md)  
     - [Encryption](https://github.com/openarsenalspecs/Open-Arsenal/blob/d507ba89684ef16a6823b4fb1a3c7f9159e8193b/Encryption.md)
     - [Fine Tuning](https://github.com/openarsenalspecs/Open-Arsenal/blob/64d0ffa8aca1b92a2fe24da1795511d2a0a95511/Fine%20Tuning.md)  
     - [Governance](https://github.com/openarsenalspecs/Open-Arsenal/blob/8024470a5ae80eb85afc7289ccfb30ca1e2374d8/Governance.md)
