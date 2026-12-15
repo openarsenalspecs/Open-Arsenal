@@ -32,6 +32,10 @@ AllPost lets users create and schedule posts for multiple social networks from a
 [Current AnchorID specification](https://roxanneardary.com/anchorid-specification/)  
 AnchorID combines verified creator identity, product sponsorships, tipping, and private financial reporting in one platform. Its Privacy and Encryption Module encrypts supported communications, financial reports, personal documents, and identity information, with user-controlled decryption and access controls.
 
+[**AuroraDNS**](https://roxanneardary.com/auroradns/)  
+[Current AuroraDNS specification](https://roxanneardary.com/auroradns-specification/)  
+AuroraDNS protects decentralized naming communications and registry operations with mandatory encryption and privacy controls. Its AuroraShield core module provides end-to-end encryption where applicable, protects communications between users, registries, resolvers, storage providers, and network nodes, and supports secure key generation, storage, rotation, revocation, and recovery.
+
 [**Authensia**](https://roxanneardary.com/authensia/)  
 [Current Authensia specification](https://roxanneardary.com/authensia-specification/)  
 Authensia is an encrypted file storage specification designed to keep immutable files verifiable and auditable while preserving cryptographic ownership and long-term records. Its Encryption Core supports end-to-end encryption, encrypted local storage and metadata, cryptographic key management and rotation, and secure decryption workflows.
@@ -64,9 +68,33 @@ CivicAssure uses AI and protected document analysis to identify insurance billin
 [Current CiviKey specification](https://roxanneardary.com/civikey-specification/)  
 CiviKey is a privacy-preserving platform for verifying citizenship, identity, and vital records without a centralized database. Its Comprehensive Encryption and Data Protection module provides end-to-end and field-level encryption, hardware-backed key protection, secure key rotation, and encrypted interagency communications.
 
+[**ClaimLock**](https://roxanneardary.com/claimlock/)  
+[Current ClaimLock specification](https://roxanneardary.com/claimlock-specification/)  
+ClaimLock protects purchase proof and identity records with encryption that cannot be switched off or pushed into an optional plugin. Its core End-to-End Encryption and Privacy module encrypts sensitive information on the client before it leaves the device, with user-controlled keys, device-specific keys, forward secrecy, secure key rotation, and encrypted backups.
+
+[**CodeDrop**](https://roxanneardary.com/codedrop/)  
+[Current CodeDrop specification](https://roxanneardary.com/codedrop-specification/)  
+CodeDrop encrypts executable packages for direct delivery so relays and intermediaries never hold the keys needed to read them. Its Secure Transmission section specifies end-to-end and authenticated encryption with forward secrecy and ephemeral session keys, its Offline Relay stores packages with end-to-end encryption in a zero-knowledge relay, and its Transfer Engine applies encryption with integrity validation.
+
 [**Cognisphere**](https://roxanneardary.com/cognisphere/)  
 [Current Cognisphere specification](https://roxanneardary.com/cognisphere-specification/)  
 Cognisphere is a downloadable AI platform that adapts to user hardware and combines multiple models, expandable intelligence modules, customizable capabilities, and comprehensive encryption and user-data protection. Its Security, Encryption, and Privacy module encrypts user data at rest, protects data in transit, and provides secure encryption key generation, storage, rotation, backup, recovery, and revocation.
+
+[**CommonVote System**](https://roxanneardary.com/commonvote-system/)  
+[Current CommonVote System specification](https://roxanneardary.com/commonvote-system-specification/)  
+CommonVote System encrypts ballots on the voter's device so election infrastructure never handles unencrypted vote data. Its Cryptography Core provides end-to-end encryption and AES-256-GCM encryption with key lifecycle management, and its Voting Engine Core provides client-side ballot encryption for secure ballot submission.
+
+[**ContactIQ**](https://roxanneardary.com/contactiq/)  
+[Current ContactIQ specification](https://roxanneardary.com/contactiq-specification/)  
+ContactIQ keeps personal and professional contact records encrypted on the device, in backups, and while synchronizing between devices. Its Encrypted Data Storage and Privacy core module requires end-to-end encryption for synchronized information, authenticated encryption for stored records, and secure key generation and management separated from synchronized data, and states encryption cannot be disabled or relegated to an optional plugin.
+
+[**Corelia**](https://roxanneardary.com/corelia/)  
+[Current Corelia specification](https://roxanneardary.com/corelia-specification/)  
+Corelia keeps published and private content encrypted under user managed keys from client to backup. Its End-to-End Encryption section provides client-side and AES-256 encryption, zero-knowledge architecture, encrypted media, pages, and backups, secure sharing, and offline encryption for encryption in digital publishing.
+
+[**Credence**](https://roxanneardary.com/credence/)  
+[Current Credence specification](https://roxanneardary.com/credence-specification/)  
+Credence encrypts borrower and lender communications, identity documents, financial records, and loan agreements across its peer-to-peer lending marketplace. Its Encryption & Data Privacy core module mandates encryption across all platform modules, with end-to-end encrypted communications, AES-256-GCM encryption for sensitive stored information, TLS 1.3 or stronger transport encryption, and secure key generation and rotation.
 
 [**CryptaVault**](https://roxanneardary.com/cryptavault/)  
 [Current CryptaVault specification](https://roxanneardary.com/cryptavault-specification/)  
@@ -80,9 +108,29 @@ CryptoCradle is an open-source global startup accelerator for fractional investm
 [Current CryptoGate specification](https://roxanneardary.com/cryptogate-specification/)  
 CryptoGate protects authentication credentials with privacy-first, device-bound identity and passkey-based access instead of stored passwords. Its CryptoGate Encryption Module provides client-side encryption, encrypted credential storage and authentication records, secure key exchange, and private key protection.
 
+[**DataDocket**](https://roxanneardary.com/datadocket/)  
+[Current DataDocket specification](https://roxanneardary.com/datadocket-specification/)  
+DataDocket protects contributor identities while publishing approved, redacted records of tax-related discrepancies for public examination. Its Encrypted Evidence Vault core module provides end-to-end and client-side encryption, user-controlled keys, encrypted metadata and backups, key rotation and revocation, and cryptographic integrity verification.
+
 [**DataLyra**](https://roxanneardary.com/datalyra/)  
 [Current DataLyra specification](https://roxanneardary.com/datalyra-specification/)  
 DataLyra is a self-hosted AI platform that encrypts data analytics and natural language queries end to end across multiple sources. Its Security Layer Module includes an end-to-end encryption engine and local-only key management to encrypt data at rest and in transit.
+
+[**Domari**](https://roxanneardary.com/domari/)  
+[Current Domari specification](https://roxanneardary.com/domari-specification/)  
+Domari keeps buyer and seller negotiations confidential with end-to-end encrypted messaging that the marketplace server cannot decrypt. Its End-to-End Encrypted Messaging Module encrypts messages on the sender device, decrypts them only on authorized recipient devices, uses authenticated encryption and key exchange protocols, and supports encrypted attachments, key rotation, and device revocation.
+
+[**Domora**](https://roxanneardary.com/domora/)  
+[Current Domora specification](https://roxanneardary.com/domora-specification/)  
+Domora encrypts sensitive domain, contact, and credential data in transit and at rest across registration and management operations. Its Security and Access Control core module encrypts sensitive information in transit and at rest, while registrant contact protection and optional encrypted storage and backups support encryption review.
+
+[**E2EAuth**](https://roxanneardary.com/e2eauth/)  
+[Current E2EAuth specification](https://roxanneardary.com/e2eauth-specification/)  
+E2EAuth encrypts its TOTP and HOTP credential vault before synchronization so synchronization providers cannot decrypt authentication secrets. Its End-to-End Encryption and Key Management core module defines authenticated encryption, secure key derivation, nonce handling, and key rotation, establishes authenticated device identities and secure key exchange for pairing, and supports device revocation with encryption key rotation.
+
+[**EviAI**](https://roxanneardary.com/eviai/)  
+[Current EviAI specification](https://roxanneardary.com/eviai-specification/)  
+EviAI protects conversations, files, memory, projects, and imported archives as an end-to-end encrypted, user-controlled intelligence platform. Its Core Security Module provides end-to-end encryption, encrypted database storage, encrypted embeddings, and encrypted archives with secure key management and AES-256 and ChaCha20-Poly1305 support.
 
 [**FederNet**](https://roxanneardary.com/federnet/)  
 [Current FederNet specification](https://roxanneardary.com/federnet-specification/)  
@@ -91,6 +139,10 @@ FederNet is an open-source networking specification designed for private app-to-
 [**FortiMind**](https://roxanneardary.com/fortimind/)  
 [Current FortiMind specification](https://roxanneardary.com/fortimind-specification/)  
 FortiMind is an open-source decision intelligence framework that applies end-to-end encryption across its reasoning outputs, data pipelines, audit records, and plugin interactions. Its Security & Encryption Core provides end-to-end encryption, encrypted storage and communications, and cryptographic integrity verification.
+
+[**GameScan**](https://roxanneardary.com/gamescan/)  
+[Current GameScan specification](https://roxanneardary.com/gamescan-specification/)  
+GameScan encrypts personally identifiable information and private communications so evidence can be shared without exposing gamers. Its Privacy, Security & Data Ownership core module encrypts personally identifiable information, protects original receipts and transaction records, and provides end-to-end encryption for private communications and applicable sensitive data for encryption review.
 
 [**GuardianNX**](https://roxanneardary.com/guardiannx/)  
 [Current GuardianNX specification](https://roxanneardary.com/guardiannx-specification/)  
@@ -104,9 +156,17 @@ HealthProof is an open-source healthcare transparency platform that protects sen
 [Current HearMeOut specification](https://roxanneardary.com/hearmeout-specification/)  
 HearMeOut is a consumer reporting platform that protects contributor identities while publishing verified business communication reports for transparency. Its Security, Encryption and Privacy module encrypts sensitive information in transit and at rest, with client-side encryption where appropriate and secure cryptographic key management.
 
+[**HearthMesh**](https://roxanneardary.com/hearthmesh/)  
+[Current HearthMesh specification](https://roxanneardary.com/hearthmesh-specification/)  
+HearthMesh connects smart-home devices across brands without surrendering household data to manufacturer ecosystems. Its End-to-End Encryption and Privacy Module encrypts data at rest, in transit, and during synchronization, with keys kept under user control.
+
 [**HerOneiros**](https://roxanneardary.com/heroneiros/)  
 [Current HerOneiros specification](https://roxanneardary.com/heroneiros-specification/)  
 HerOneiros is an open-source inner-awareness platform specification that keeps journaling, dreams, cycles, and communication under user control through privacy-first design. Its Security & Encryption Module defines end-to-end and AES-256 encryption, secure key management, encrypted backups, and zero-knowledge architecture options.
+
+[**Horizon Framework**](https://roxanneardary.com/horizon-framework/)  
+[Current Horizon Framework specification](https://roxanneardary.com/horizon-framework-specification/)  
+Horizon Framework protects enterprise AI data with encryption in storage, in transit, and in its audit records. Its Security and Privacy Module requires encryption at rest and in transit with sensitive data detection, data classification, configurable redaction, and secure credential management for encryption across AI architecture components.
 
 [**InspectHome**](https://roxanneardary.com/inspecthome/)  
 [Current InspectHome specification](https://roxanneardary.com/inspecthome-specification/)  
@@ -128,9 +188,17 @@ KeyframeAI is an open-source design and animation platform with encryption by de
 [Current Keyra specification](https://roxanneardary.com/keyra-specification/)  
 Keyra is an open-source, quantum-safe authentication platform that protects identity with post-quantum security, zero-knowledge proofs, and secure key recovery. Its Homomorphic Encryption Plugin provides privacy-preserving encrypted computation, encrypted authentication processing, and privacy-preserving verification.
 
+[**Kryptra**](https://roxanneardary.com/kryptra/)  
+[Current Kryptra specification](https://roxanneardary.com/kryptra-specification/)  
+Kryptra protects stored and transmitted information with authenticated encryption that rejects tampered ciphertext instead of decrypting it. Its Authenticated Data Encryption core module specifies AES-256-GCM, unique nonces for every operation under the same key, authenticated metadata, separate encryption keys, and secure re-encryption and key rotation for files, databases, messages, backups, and application data.
+
 [**LatticePay**](https://roxanneardary.com/latticepay/)  
 [Current LatticePay specification](https://roxanneardary.com/latticepay-specification/)  
 LatticePay is encrypted payment infrastructure for private, local-first commerce under merchant control. Its Encryption & Privacy Module protects sensitive commerce information with end-to-end and client-side encryption, encrypted transaction payloads and receipts, and forward-secret session keys.
+
+[**MeshCore**](https://roxanneardary.com/meshcore/)  
+[Current MeshCore specification](https://roxanneardary.com/meshcore-specification/)  
+MeshCore keeps identity data encrypted at rest, in synchronization, and in every export or backup package. Its Vault Core provides an encrypted identity vault, encrypted local storage, and a portable encrypted vault format, supported by end-to-end encrypted synchronization and zero-knowledge design for encryption of credentials.
 
 [**MeshUnion**](https://roxanneardary.com/meshunion/)  
 [Current MeshUnion specification](https://roxanneardary.com/meshunion-specification/)  
@@ -143,6 +211,22 @@ MetaSpec is a fully encrypted, locally operated kit that grows one idea into spe
 [**MindCache**](https://roxanneardary.com/mindcache/)  
 [Current MindCache specification](https://roxanneardary.com/mindcache-specification/)  
 MindCache is an open-source specification for persistent AI memory with privacy-aware access, retention, redaction, and deletion controls. Its Encryption Plugin provides at-rest, field-level, and memory-level encryption with key management integration, key rotation, and encrypted export.
+
+[**MindLedger**](https://roxanneardary.com/mindledger/)  
+[Current MindLedger specification](https://roxanneardary.com/mindledger-specification/)  
+MindLedger encrypts client records, AI activity logs, backups, and dashboard communications across the whole platform. Its Security Core Module provides end-to-end encryption with encrypted client records, encrypted backups, and protected dashboard communications for encryption of business data.
+
+[**Model2Market**](https://roxanneardary.com/model2market/)  
+[Current Model2Market specification](https://roxanneardary.com/model2market-specification/)  
+Model2Market qualifies software only when its encryption protections are enabled by default. Its Encryption-by-Default Security Qualification module verifies default encryption at rest for data stores and backups and encryption in transit for networks and APIs for encryption assurance in software adoption.
+
+[**NodeHR**](https://roxanneardary.com/nodehr/)  
+[Current NodeHR specification](https://roxanneardary.com/nodehr-specification/)  
+NodeHR encrypts workforce records at rest, in transit, and at the field level for the most sensitive information. Its Security and Privacy Module provides encryption at rest and in transit, field-level encryption, and secure key management for encryption of employee and HR data.
+
+[**NodeVeil**](https://roxanneardary.com/nodeveil/)  
+[Current NodeVeil specification](https://roxanneardary.com/nodeveil-specification/)  
+NodeVeil encrypts diagnostic requests, relay traffic, and stored histories so relays cannot read the measurements they carry. Its End-to-End Encryption and Cryptographic Protection core module provides authenticated encryption, HPKE, ephemeral key exchange, and encryption at rest for encryption of network diagnostic data.
 
 [**Novara**](https://roxanneardary.com/novara/)  
 [Current Novara specification](https://roxanneardary.com/novara-specification/)  
@@ -176,6 +260,10 @@ OpenGrievance is an open-source platform designed around privacy by design, end-
 [Current OpenShift specification](https://roxanneardary.com/openshift-specification/)  
 OpenShift is an open-source encrypted workforce marketplace for flexible contractor shifts, identity verification, secure payments, and automated tax compliance. Its Encryption and Data Protection Module protects data in transit and at rest, supported private communications, sensitive documents, identity records, tax files, backups, and cryptographic keys.
 
+[**OpenSignal**](https://roxanneardary.com/opensignal/)  
+[Current OpenSignal specification](https://roxanneardary.com/opensignal-specification/)  
+OpenSignal encrypts collaboration at the client before anything reaches a relay or storage server. For encryption prerequisites, its end-to-end encryption core feature provides client-side key management, per-session encryption keys, and workspace-level encryption keys.
+
 [**OpenSkill Registry**](https://roxanneardary.com/openskill-registry/)  
 [Current OpenSkill Registry specification](https://roxanneardary.com/openskill-registry-specification/)  
 OpenSkill Registry keeps personal data encrypted while connecting verified individuals to nearby flexible work. Its Data Privacy & Encryption Module provides encryption of personal information at rest and data in transit, field-level encryption for sensitive information, encrypted identity storage, and key rotation policies.
@@ -184,13 +272,33 @@ OpenSkill Registry keeps personal data encrypted while connecting verified indiv
 [Current Origin specification](https://roxanneardary.com/origin-specification/)  
 Origin protects a universal digital identity with encrypted credentials and user-controlled personal information. Its Encrypted Personal Information Module supports end-to-end encrypted synchronization, client-side encryption, secure key management, and selective disclosure.
 
+[**OutcomeAtlas**](https://roxanneardary.com/outcomeatlas/)  
+[Current OutcomeAtlas specification](https://roxanneardary.com/outcomeatlas-specification/)  
+OutcomeAtlas keeps sensitive graduate records unreadable in storage and while they move across the network. Its Contributor Privacy and Data Protection module encrypts sensitive information in transit and at rest and separates identity verification from public profiles for encryption of contributor data.
+
 [**PayHarbor**](https://roxanneardary.com/payharbor/)  
 [Current PayHarbor specification](https://roxanneardary.com/payharbor-specification/)  
 PayHarbor is an open-source payment platform with secure merchant processing, peer-to-peer transfers, digital wallets, invoicing, and fee-free payment services. Its Security and Encryption Module provides TLS, encrypted storage and backups, end-to-end encryption for supported private communications, secure key management, and key rotation.
 
+[**PayInsight**](https://roxanneardary.com/payinsight/)  
+[Current PayInsight specification](https://roxanneardary.com/payinsight-specification/)  
+PayInsight is a privacy-first employment marketplace where candidates control when protected identity information is disclosed to employers. Its Identity and Privacy and Secure Messaging modules satisfy encryption prerequisites with end-to-end encryption for sensitive information and messages, encryption at rest, and secure key management.
+
 [**PersonaVenture**](https://roxanneardary.com/personaventure/)  
 [Current PersonaVenture specification](https://roxanneardary.com/personaventure-specification/)  
 PersonaVenture is an open-source AI platform for turning personal skills, passions, and talents into sustainable ventures with private user data protected by end-to-end encryption. Its End to End Encryption Module requires all private user data to be protected using end-to-end encryption, including encrypted messaging, documents, and file exchange.
+
+[**Phonic**](https://roxanneardary.com/phonic/)  
+[Current Phonic specification](https://roxanneardary.com/phonic-specification/)  
+Phonic protects recorded calls and voicemails as sensitive household communication data rather than ordinary call logs. Its Privacy and Security module encrypts stored recordings and voicemail and supports end-to-end encryption where technically applicable, alongside access controls between household members.
+
+[**PolyConnect**](https://roxanneardary.com/polyconnect/)  
+[Current PolyConnect specification](https://roxanneardary.com/polyconnect-specification/)  
+PolyConnect protects API traffic in transit through a stateless encrypted proxy that retains no sensitive data while routing requests between clients and third-party services. Its Stateless Encrypted Proxy Module provides end-to-end encryption, ephemeral authentication tokens, zero-sensitive-data-retention operation, and independent tenant encryption boundaries, meeting Encryption prerequisites for encrypted transport without persistent credential storage.
+
+[**PrismAudit**](https://roxanneardary.com/prismaudit/)  
+[Current PrismAudit specification](https://roxanneardary.com/prismaudit-specification/)  
+PrismAudit reveals how applications communicate, where observable data goes, and which transfers remain hidden behind encrypted sessions. Its Encrypted Traffic and Protocol Intelligence and Privacy, Encryption, and User Data Sovereignty core modules analyze TLS certificates and handshake metadata, identify insecure protocol configurations, and encrypt locally stored monitoring records.
 
 [**PrivateSwitch**](https://roxanneardary.com/privateswitch/)  
 [Current PrivateSwitch specification](https://roxanneardary.com/privateswitch-specification/)  
@@ -200,6 +308,18 @@ PrivateSwitch keeps call screening, routing, and communications under local owne
 [Current PrivyKey specification](https://roxanneardary.com/privykey-specification/)  
 PrivyKey is a modular two-factor authentication platform that keeps authentication secrets in an encrypted local vault under zero-knowledge, privacy-first protection. Its Secure Vault provides encrypted local storage with automatic locking, while Encrypted Synchronization encrypts authentication data before transmission so synchronization services cannot access plaintext secrets.
 
+[**Proofora**](https://roxanneardary.com/proofora/)  
+[Current Proofora specification](https://roxanneardary.com/proofora-specification/)  
+Proofora protects identity verification traffic between users, devices, identity providers, and verification services with encrypted, authenticated connections. Its Secure Communication Module encrypts sensitive communications, verifies endpoint identities, and supports cryptographic session establishment with replay and message-modification protection required for encryption in identity flows.
+
+[**ProofRail**](https://roxanneardary.com/proofrail/)  
+[Current ProofRail specification](https://roxanneardary.com/proofrail-specification/)  
+ProofRail protects sensitive financial and identity information while still producing verifiable transaction records. Its Privacy Core applies encryption with selective disclosure, privacy-preserving credentials, zero-knowledge verification, access controls, and private transaction metadata required for encryption of payment data.
+
+[**PublicGives**](https://roxanneardary.com/publicgives/)  
+[Current PublicGives specification](https://roxanneardary.com/publicgives-specification/)  
+PublicGives keeps confidential donor identity separate from the name shown beside a public contribution. Its Donor Privacy and Identity Separation module encrypts donor contact and verification information, while its Security and Data Protection module requires authenticated encryption and managed keys, meeting the encryption prerequisite of protecting stored sensitive records.
+
 [**PublicSafe**](https://roxanneardary.com/publicsafe/)  
 [Current PublicSafe specification](https://roxanneardary.com/publicsafe-specification/)  
 PublicSafe is an open-source browser extension specification centered on local encryption and secure key management for private browsing. It provides client-side tools to encrypt text, form inputs, messages, and files locally using AES-256-GCM and elliptic curve cryptography, with keys generated and stored on the device.
@@ -208,9 +328,25 @@ PublicSafe is an open-source browser extension specification centered on local e
 [Current PureScript specification](https://roxanneardary.com/purescript-specification/)  
 PureScript is an open-source document writer that keeps encrypted writing, formatting, and sharing under the authorized user's control. Its Encryption Engine provides document confidentiality through encryption by default, strong authenticated encryption, per-document keys, key wrapping, and key rotation.
 
+[**QuantumPay**](https://roxanneardary.com/quantumpay/)  
+[Current QuantumPay specification](https://roxanneardary.com/quantumpay-specification/)  
+QuantumPay encrypts payment data in transit and at rest while protecting the keys that authorize transactions. Its Security and Cryptographic Services core module provides encryption in transit and at rest, secure key management, hardware-backed key protection, key rotation, and certificate and secrets management required for encryption of financial records.
+
+[**QuantumSanctum**](https://roxanneardary.com/quantumsanctum/)  
+[Current QuantumSanctum specification](https://roxanneardary.com/quantumsanctum-specification/)  
+QuantumSanctum encrypts files, folders, metadata, and collaboration spaces so plaintext does not leave the device. Its Core Security & Encryption section provides end-to-end and client-side encryption with secure key management, key rotation, threshold key recovery, and post-quantum cryptography, which requires key custody and recovery responsibilities to be settled before encrypted workspaces are shared.
+
+[**Rulea**](https://roxanneardary.com/rulea/)  
+[Current Rulea specification](https://roxanneardary.com/rulea-specification/)  
+Rulea protects compliance guidance data with a dedicated security layer for identity, permissions, and encrypted handling. Its Security Module covers authentication, authorization, encryption, and audit logging through named Identity, Permissions, Encryption, and Audit Services submodules required for encryption review.
+
 [**SandNet**](https://roxanneardary.com/sandnet/)  
 [Current SandNet specification](https://roxanneardary.com/sandnet-specification/)  
 SandNet is a privacy-first, open source game creation ecosystem designed to keep user data, communications, and creations encrypted. Its Security and Encryption Module covers encryption in transit and at rest, end-to-end encrypted messaging, encrypted profiles and assets, user-controlled keys, and secure key recovery.
+
+[**ScribeVault**](https://roxanneardary.com/scribevault/)  
+[Current ScribeVault specification](https://roxanneardary.com/scribevault-specification/)  
+ScribeVault encrypts patient records, recordings, transcripts, and consent records under the control of the deploying organization. Its Encrypted Patient Records module provides encryption of patient records, clinical documentation, recordings, transcripts, and consent records, with access control, role-based permissions, authentication, audit logging, and user-selectable self-hosted storage.
 
 [**Secure Journal Engine**](https://roxanneardary.com/secure-journal-engine/)  
 [Current Secure Journal Engine specification](https://roxanneardary.com/secure-journal-engine-specification/)  
@@ -228,9 +364,17 @@ SelfRoot is passwordless biometric identity infrastructure that keeps sensitive 
 [Current Sentryx specification](https://roxanneardary.com/sentryx-specification/)  
 Sentryx is a modular open-source cloud backup system that, where client-side encryption is enabled, encrypts sensitive backup contents on the originating device before transmission. Its Encryption and Key Management Module provides end-to-end client-side encryption, unique keys for backups or snapshots, key rotation, and encrypted backup metadata.
 
+[**SharedRail**](https://roxanneardary.com/sharedrail/)  
+[Current SharedRail specification](https://roxanneardary.com/sharedrail-specification/)  
+SharedRail is an open-source payment network for direct, borderless transfers without centralized intermediaries, using verified identities and instant currency conversion. Its Security Module provides end-to-end encryption, encryption in transit and at rest, forward secrecy, cryptographic signatures, and public key management.
+
 [**ShiftFill**](https://roxanneardary.com/shiftfill/)  
 [Current ShiftFill specification](https://roxanneardary.com/shiftfill-specification/)  
 ShiftFill is an open-source shift marketplace that protects worker identity, employment, payroll, and tax records while coordinating coverage. Its Security, Encryption, and Privacy module encrypts sensitive data at rest, in transit, at field level, in supported private communications, and in backups, with independent key management and rotation.
+
+[**SmartVault**](https://roxanneardary.com/smartvault-2/)  
+[Current SmartVault specification](https://roxanneardary.com/smartvault-specification/)  
+SmartVault protects depositor and financial records with encryption at rest, in transit, and at the field level for sensitive information. Its Encryption, Privacy, and Identity Security core module supports application-level and field-level encryption, secure key management with rotation, recovery, and revocation, multi-factor authentication, granular access controls, and protected backups, archives, documents, and exports.
 
 [**Solidus**](https://roxanneardary.com/solidus/)  
 [Current Solidus specification](https://roxanneardary.com/solidus-specification/)  
@@ -248,6 +392,10 @@ TalentBeacon is an open-source hiring platform built around transparent pay, det
 [Current Vanta specification](https://roxanneardary.com/vanta-specification/)  
 Vanta is a next-generation open-source assistant designed around intelligent conversation, anonymous research, protected personal data, reasoning, voice and visual interaction, and task automation. Its Privacy and Encryption Module provides end-to-end encryption for supported communications and synchronization, encryption of personal data at rest, and local key generation with user-controlled key management.
 
+[**VectorIDE**](https://roxanneardary.com/vectoride/)  
+[Current VectorIDE specification](https://roxanneardary.com/vectoride-specification/)  
+VectorIDE keeps collaborative coding private by encrypting shared sessions and project data on the client side before they reach any server. Its End-to-End Encrypted Collaboration section specifies shared coding sessions, secure pair programming, multi-user editing, workspace encryption, encrypted session keys, and a zero-knowledge architecture so servers never have access to decrypted source code.
+
 [**Veriscope**](https://roxanneardary.com/veriscope/)  
 [Current Veriscope specification](https://roxanneardary.com/veriscope-specification/)  
 Veriscope supports property insurance policy comparison, premium analysis, claims verification, and coverage transparency. Its Encrypted Document Submission and Evidence Management module provides encrypted submission and storage with document integrity verification and provenance records.
@@ -260,9 +408,13 @@ VigilQuantum is a self-healing quantum operating system designed to protect work
 [Current WealthGuard specification](https://roxanneardary.com/wealthguard-specification/)  
 WealthGuard is an open-source, end-to-end encrypted retirement planner for building and transferring generational wealth with AI-assisted tax and investment analysis. Its End-to-End Encryption Module protects user data during storage, synchronization, and authorized sharing with client-side encryption and user-controlled decryption.
 
+[**Zenith**](https://roxanneardary.com/zenith/)  
+[Current Zenith specification](https://roxanneardary.com/zenith-specification/)  
+Zenith makes encrypted routing the non-negotiable default for every connected device, refusing unencrypted fallback when a tunnel fails. Its Mandatory Encryption and Traffic Protection core module establishes authenticated encrypted tunnels automatically, protects DNS queries, supports cryptographic key generation, storage, rotation, and revocation, and blocks traffic when required encryption becomes unavailable.
+
 [**Zypher**](https://roxanneardary.com/zypher/)  
 [Current Zypher specification](https://roxanneardary.com/zypher-specification/)  
-Zypher is a privacy-preserving universal login platform built around user-controlled credentials and proof of personhood. Its Encrypted Identity Vault Module protects locally generated keys and credentials with device-controlled storage, encrypted backups, selective disclosure, rotation, revocation, and recovery.
+Zypher is a privacy-preserving universal login platform built around user-controlled credentials and proof of personhood. Its Encrypted Identity Vault Module protects locally generated keys and credentials with device-controlled storage, encrypted backups, selective disclosure, rotation, revocation, and recovery.  
 
 ---
 
