@@ -455,6 +455,7 @@ Open-Arsenal-Index/
     - [Edge AI](https://github.com/openarsenalspecs/Open-Arsenal/blob/633fe8fc08551f72f7535c842b5500a371b6d1d6/Edge%20AI.md)
     - [Embeddings](https://github.com/openarsenalspecs/Open-Arsenal/blob/1bb3342fd9f4dc118e7dded52e5ec1c98a7bdf11/Embeddings.md)  
     - [Encryption](https://github.com/openarsenalspecs/Open-Arsenal/blob/d507ba89684ef16a6823b4fb1a3c7f9159e8193b/Encryption.md)
+    - [Evaluations](https://github.com/openarsenalspecs/Open-Arsenal/blob/698f02f567a5afcc59f377bde9847f7707e0177c/Evaluations.md)  
     - [Fine Tuning](https://github.com/openarsenalspecs/Open-Arsenal/blob/64d0ffa8aca1b92a2fe24da1795511d2a0a95511/Fine%20Tuning.md)  
     - [Governance](https://github.com/openarsenalspecs/Open-Arsenal/blob/8024470a5ae80eb85afc7289ccfb30ca1e2374d8/Governance.md)
     - [Large Language Models](https://github.com/openarsenalspecs/Open-Arsenal/blob/05c7d49ded6e0a13eb984ee0d9bcebb580f872fc/Large%20Language%20Models.md)  
